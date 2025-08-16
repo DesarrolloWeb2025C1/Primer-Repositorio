@@ -13,17 +13,18 @@ Este es un proyecto básico para mostrar a los estudiantes los fundamentos de HT
 
 ## Cómo Usar 🤔
 
-1. Clona el repositorio en tu computadora.
-2. [![Pasos](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/main/sitioweb-ezequiel/imges/desarrollo1.PNG)](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/main/sitioweb-ezequiel/imges/desarrollo1.PNG)
-3. abre la terminal de git o la de VS code y raliza los siguientes pasos:
+1. Para clona el repositorio en tu computadora copias el enlace de Github.
+[![Pasos](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/main/sitioweb-ezequiel/imges/desarrollo1.PNG)](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/main/sitioweb-ezequiel/imges/desarrollo1.PNG)
+2. abrí la terminal de git o la de VS code y raliza los siguientes pasos:
 [![Pasos](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/refs/heads/main/sitioweb-ezequiel/imges/image.png)
-4. Abre `index.html` en vscode.
-5. Edita la sección de "Información Personal" directamente en el código para agregar tu nombre, apellido, foto 4x4, y cualquier otra información adicional, tambien en el CSS puedes editar colores, margenes tamaños, etc.
-5. Guarda los cambios y abre `index.html` con la extension live server para ver el sitio web con tu información actualizada.
+4. Abrí el archivo `index.html` en vscode.
+5. Edita la sección de "Información Personal" directamente en el código para agregar tu nombre, apellido, foto 4x4, y cualquier otra información adicional, tambien en el CSS podés editar colores, margenes tamaños, etc.
+6. Guarda los cambios y abre `index.html` con la extension live server para ver el sitio web con tu información actualizada.
 
 
 <div align="center">
     <img src="https://www.unpaz.edu.ar/sites/default/files/unpaz_logo_2020.png" alt="UNPAZ Logo" width="200">
 </div>
+
 
 
