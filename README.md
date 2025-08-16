@@ -14,9 +14,11 @@ Este es un proyecto básico para mostrar a los estudiantes los fundamentos de HT
 ## Cómo Usar 🤔
 
 1. Clona el repositorio en tu computadora.
-2. [![Pasos]([https://raw.githubusercontent.com/igorezequiel22/E-commerce-DesarrolloWeb/main/public/images/1725095447654.png](https://github.com/igorezequiel22/Sitio-Web-HTML-CSS/blob/main/sitioweb-ezequiel/imges/desarrollo1.PNG "Paso 1")]
-3. Abre `index.html` en vscode.
-4. Edita la sección de "Información Personal" directamente en el código para agregar tu nombre, apellido, foto 4x4, y cualquier otra información adicional, tambien en el CSS puedes editar colores, margenes tamaños, etc.
+2. [![Pasos](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/main/sitioweb-ezequiel/imges/desarrollo1.PNG)](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/main/sitioweb-ezequiel/imges/desarrollo1.PNG)
+3. abre la terminal de git o la de VS code y raliza los siguientes pasos:
+[![Pasos](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/refs/heads/main/sitioweb-ezequiel/imges/image.png)
+4. Abre `index.html` en vscode.
+5. Edita la sección de "Información Personal" directamente en el código para agregar tu nombre, apellido, foto 4x4, y cualquier otra información adicional, tambien en el CSS puedes editar colores, margenes tamaños, etc.
 5. Guarda los cambios y abre `index.html` con la extension live server para ver el sitio web con tu información actualizada.
 
 
