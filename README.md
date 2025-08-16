@@ -14,11 +14,13 @@ Este es un proyecto básico para mostrar a los estudiantes los fundamentos de HT
 ## Cómo Usar 🤔
 
 1. Clona el repositorio en tu computadora.
-2. Abre `index.html` en vscode.
-3. Edita la sección de "Información Personal" directamente en el código para agregar tu nombre, apellido, foto 4x4, y cualquier otra información adicional, tambien en el CSS puedes editar colores, margenes tamaños, etc.
-4. Guarda los cambios y abre `index.html` con la extension live server para ver el sitio web con tu información actualizada.
+2. [![Pasos]([https://raw.githubusercontent.com/igorezequiel22/E-commerce-DesarrolloWeb/main/public/images/1725095447654.png](https://github.com/igorezequiel22/Sitio-Web-HTML-CSS/blob/main/sitioweb-ezequiel/imges/desarrollo1.PNG?raw=true) "Paso 1")]
+3. Abre `index.html` en vscode.
+4. Edita la sección de "Información Personal" directamente en el código para agregar tu nombre, apellido, foto 4x4, y cualquier otra información adicional, tambien en el CSS puedes editar colores, margenes tamaños, etc.
+5. Guarda los cambios y abre `index.html` con la extension live server para ver el sitio web con tu información actualizada.
 
 
 <div align="center">
     <img src="https://www.unpaz.edu.ar/sites/default/files/unpaz_logo_2020.png" alt="UNPAZ Logo" width="200">
 </div>
+
