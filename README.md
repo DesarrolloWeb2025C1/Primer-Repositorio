@@ -13,7 +13,7 @@ Este es un proyecto básico para mostrar a los estudiantes los fundamentos de HT
 
 ## Cómo Usar 🤔
 
-1. Para clona el repositorio en tu computadora copias el enlace de Github.
+1. Para clonar el repositorio en tu computadora, primero copias el enlace de Github.
 [![Pasos](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/main/sitioweb-ezequiel/imges/desarrollo1.PNG)](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/main/sitioweb-ezequiel/imges/desarrollo1.PNG)
 2. abrí la terminal de git o la de VS code y raliza los siguientes pasos:
 [![Pasos](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/refs/heads/main/sitioweb-ezequiel/imges/image.png)
@@ -25,6 +25,7 @@ Este es un proyecto básico para mostrar a los estudiantes los fundamentos de HT
 <div align="center">
     <img src="https://www.unpaz.edu.ar/sites/default/files/unpaz_logo_2020.png" alt="UNPAZ Logo" width="200">
 </div>
+
 
 
 
