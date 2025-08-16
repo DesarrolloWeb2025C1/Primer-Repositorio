@@ -15,7 +15,7 @@ Este es un proyecto básico para mostrar a los estudiantes los fundamentos de HT
 
 1. Para clonar el repositorio en tu computadora, primero copias el enlace de Github.
 [![Pasos](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/main/sitioweb-ezequiel/imges/desarrollo1.PNG)](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/main/sitioweb-ezequiel/imges/desarrollo1.PNG)
-2. abrí la terminal de git o la de VS code y raliza los siguientes pasos:
+2. abrí la terminal de Git o la de VS code y realiza los siguientes pasos:
 [![Pasos](https://raw.githubusercontent.com/igorezequiel22/Sitio-Web-HTML-CSS/refs/heads/main/sitioweb-ezequiel/imges/image.png)
 4. Abrí el archivo `index.html` en vscode.
 5. Edita la sección de "Información Personal" directamente en el código para agregar tu nombre, apellido, foto 4x4, y cualquier otra información adicional, tambien en el CSS podés editar colores, margenes tamaños, etc.
@@ -25,6 +25,7 @@ Este es un proyecto básico para mostrar a los estudiantes los fundamentos de HT
 <div align="center">
     <img src="https://www.unpaz.edu.ar/sites/default/files/unpaz_logo_2020.png" alt="UNPAZ Logo" width="200">
 </div>
+
 
 
 
