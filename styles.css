@@ -1,7 +1,7 @@
 
 body {
     height: 100%;
-    font-family: Arial, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif, sans-serif;
     margin: 0;
     padding: 0;
     background-color: #bbdefb;
@@ -20,7 +20,7 @@ body {
 .navbar-blanco .logo-unpaz { height: 40px; margin-right: 20px; }
 
 .navbar-celeste {
-    background-color: #2980B9;
+    background-color: #81A35C;
     color: #ffffff;
     padding: 10px;
     text-align: center;
@@ -37,7 +37,7 @@ body {
 
 .container {
     display: flex;
-    background-color: #bbdefb;
+    background-color: #C5D5B4;
     padding: 0;
     gap: 2%;
     height: calc(100vh - 80px - 40px); 
@@ -47,7 +47,7 @@ body {
 
 .sidebar {
     flex: 0 0 28%;
-    background-color: #e3f2fd;
+    background-color: #D9E2D5;
     padding: 1vw 1vw;
     text-align: center;
     border-right: 1px solid #000000;
@@ -69,11 +69,19 @@ body {
 .main-content img {
     width: 100%;
     max-width: 300px;
+    float: right
   
     height: auto;
     display: block;
 }
-
+.main-content img {
+    width: 100%;
+    max-width: 300px;
+    float: left
+  
+    height: auto;
+    display: auto;
+}
 .text-content {
     flex: 0 1 44%;
     max-width: 640px;
@@ -94,10 +102,10 @@ body {
 }
 
 .footer {
-    background-color: #1565c0;
+    background-color: #81A35C;
     color: #ffffff;
     text-align: center;
-    padding: 10px;
+    padding: 1px;
     position: fixed;
     bottom: 0;
     width: 100%;
